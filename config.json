@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "defaultRelay": "ws://127.0.0.1:3456",
+  "defaultRelay": "wss://roh-relay.onrender.com",
   "fallbackRelay": null,
   "motd": "Welcome to Roh — روح",
   "minAppVersion": "1.0.0"
